@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/job-learning-lab.iml" filepath="$PROJECT_DIR$/job-learning-lab.iml" />
+      <module fileurl="file://$PROJECT_DIR$/radar-digest/radar-digest.iml" filepath="$PROJECT_DIR$/radar-digest/radar-digest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/radar-scout/radar-scout.iml" filepath="$PROJECT_DIR$/radar-scout/radar-scout.iml" />
+    </modules>
+  </component>
+</project>
