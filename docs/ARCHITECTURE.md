@@ -107,9 +107,15 @@ watch no se solapan a esa resolución.
   React/Vite)
 - [x] Contrato común `Scout` (Python) — interfaz + modelo `Signal`
 - [x] Entidades JPA `Watch`, `Insight` (+ repositorios Spring Data)
-- [ ] Dependencia DynamoDB + Reader de Signals en `Radar Insights`
-- [ ] Primer Job de Spring Batch (Reader/Processor/Writer) para `github_trends`
+- [x] Dependencia DynamoDB + Reader de Signals en `Radar Insights`
+  (`batch/common/SignalRecord`, `SignalRecordMapper`)
+- [x] Primer Job de Spring Batch (Reader/Processor/Writer) para `github_trends`
+  (`batch/watches/githubtrends/GithubTrendsJobConfig`, con tests)
+- [x] API REST de `Watch`/`Insight` (`web/watch`, `web/insight`) para que
+  `radar-console` consuma
 - [ ] Formulario dinámico en `radar-console`
+- [ ] Scheduling/trigger del Job de `github_trends` (queda fuera del tramo
+  actual — ver Javadoc de `GithubTrendsJobConfig`)
 
 ## Metodología de trabajo
 
